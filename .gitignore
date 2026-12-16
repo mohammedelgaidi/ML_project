@@ -1,0 +1,21 @@
+# Datasets
+backend/data/raw/*
+backend/data/processed/*
+
+# Keep folder structure in Git
+!backend/data/raw/.gitkeep
+!backend/data/processed/.gitkeep
+
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+
+# Saved ML models
+*.joblib
+*.pkl
+*.parquet
+
+# Environment variables
+.env

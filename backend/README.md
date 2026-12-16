@@ -1,0 +1,1 @@
+run project uvicorn backend.app.main:app --reload
