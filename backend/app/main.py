@@ -1,6 +1,6 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
-
+ 
 # Initialisation de l'application FastAPI
 app = FastAPI(
     title="Mining Process Quality Prediction API",
